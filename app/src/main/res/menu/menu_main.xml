@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_contacto"
+        android:title="Contacto"
+        android:icon="@android:drawable/ic_menu_send"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_acerca_de"
+        android:title="Acerca de"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_favoritos"
+        android:title="Favoritos"
+        android:icon="@android:drawable/btn_star_big_on"
+        android:showAsAction="never" />
+</menu>
+
+
+
+
